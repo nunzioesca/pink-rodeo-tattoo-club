@@ -84,11 +84,11 @@ Buttons: **Message me on Instagram** and **Follow me on Instagram**. Under them,
 - One row: © 2026 Pink Rodeo Tattoo Club. All rights reserved. and the "Cookie choices" button.
 - **Copyright** (h2, small, runs in with the text; added 24 October 2026): "The photos, designs, words and logo on this site belong to Pink Rodeo Tattoo Club and Federica Aiello. Please do not copy, reuse or repost them without written permission. To ask, message me on Instagram." Federica must confirm she owns the photos (see her note on client consent).
 - **Privacy** (h2, small, runs in with the text):
-  > I use Google Analytics to count visits and link clicks, only if you press Accept; until then nothing is sent and no analytics cookies are set. This site has no forms and I collect no names or contact details. Your choice is saved on your device. Google Fonts sees your IP address when the page loads, and my host may keep standard server logs. The Instagram, TikTok and email links go to services with their own privacy policies.
+  > I use Google Analytics to count visits and link clicks, and to check whether my Google ads lead to a message, only if you press Accept; until then nothing is sent and no analytics or advertising cookies are set. I do not use it to show you personalised ads. This site has no forms and I collect no names or contact details. Your choice is saved on your device. Google Fonts sees your IP address when the page loads, and my host may keep standard server logs. The Instagram, TikTok and email links go to services with their own privacy policies.
 - Note to you (not on the page): this is plain-English drafting, **not legal advice**.
 
 **Consent banner**
-> I use Google Analytics to see how this page is used. It only runs if you accept. [Accept] [Decline]
+> I use Google Analytics to see how this page is used, and to check whether my Google ads lead to messages. It only runs if you accept. [Accept] [Decline]
 
 **404 page** (`404.html`, not indexed): "This page isn't here", one short line and a "Back to the home page" button.
 
@@ -128,7 +128,7 @@ Details:
 
 - `script.js` starts with one clearly marked block: `const GA_MEASUREMENT_ID = "G-XXXXXXXXXX";`. The ID is never written into the visible page.
 - Consent Mode v2: in `<head>`, a tiny inline script sets `dataLayer`, `gtag()` and `gtag("consent","default", {analytics_storage:"denied", ad_storage:"denied", ad_user_data:"denied", ad_personalization:"denied"})`.
-- "Basic" mode: Google's `gtag.js` is only downloaded after the visitor accepts, then `consent update` sets analytics storage to granted. This keeps the privacy notice accurate (nothing leaves the browser before consent). Trade-off: no modelled data for people who decline.
+- "Basic" mode: Google's `gtag.js` is only downloaded after the visitor accepts, then `consent update` sets `analytics_storage`, `ad_storage` and `ad_user_data` to granted (changed 29 Nov 2026 so Google Ads can count a GA4 key event that follows an ad click). `ad_personalization` and Google signals stay off, so there are no personalised ads or remarketing audiences. Decline sets all three back to denied and removes `_ga*` and `_gcl*` cookies. The stored choice key is `prtc-analytics-consent-v2`: everyone who chose under the old wording is asked again. This keeps the privacy notice accurate (nothing leaves the browser before consent). Trade-off: no modelled data for people who decline.
 - If the ID is still the placeholder, nothing loads at all.
 - Choice stored in `localStorage` (wrapped in try/catch). Banner appears only if no choice is stored. "Cookie choices" reopens it.
 - Events, set by `data-event` attributes and one delegated click listener:

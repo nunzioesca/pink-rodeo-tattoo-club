@@ -12,7 +12,10 @@ var GA_MEASUREMENT_ID = 'G-WEJ9S352CD';
 (function () {
   'use strict';
 
-  var STORAGE_KEY = 'prtc-analytics-consent'; // stores "granted" or "denied"
+  // Stores "granted" or "denied". The key changed on the day the banner started
+  // to mention Google ads, so everyone who chose before is asked again.
+  var STORAGE_KEY = 'prtc-analytics-consent-v2';
+  try { window.localStorage.removeItem('prtc-analytics-consent'); } catch (e) { /* nothing to remove */ }
 
   var banner = document.getElementById('consent');
   var acceptButton = document.getElementById('consent-accept');
@@ -45,7 +48,8 @@ var GA_MEASUREMENT_ID = 'G-WEJ9S352CD';
       domains.push('.' + hostParts.slice(i).join('.'));
     }
     names.forEach(function (name) {
-      if (name.indexOf('_ga') !== 0) { return; }
+      // _ga cookies belong to Google Analytics, _gcl cookies to Google ads measurement.
+      if (name.indexOf('_ga') !== 0 && name.indexOf('_gcl') !== 0) { return; }
       domains.forEach(function (domain) {
         document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + domain;
       });
@@ -57,7 +61,13 @@ var GA_MEASUREMENT_ID = 'G-WEJ9S352CD';
     analyticsOn = true;
     if (!idIsReal()) { return; }
     window['ga-disable-' + GA_MEASUREMENT_ID] = false;
-    gtag('consent', 'update', { analytics_storage: 'granted' });
+    // ad_storage and ad_user_data let Google Ads count a message that follows an ad click.
+    // ad_personalization stays denied: no personalised ads or remarketing.
+    gtag('consent', 'update', {
+      analytics_storage: 'granted',
+      ad_storage: 'granted',
+      ad_user_data: 'granted'
+    });
     if (scriptRequested) { return; }
     scriptRequested = true;
     var tag = document.createElement('script');
@@ -75,8 +85,13 @@ var GA_MEASUREMENT_ID = 'G-WEJ9S352CD';
     analyticsOn = false;
     if (!idIsReal()) { return; }
     window['ga-disable-' + GA_MEASUREMENT_ID] = true;
-    gtag('consent', 'update', { analytics_storage: 'denied' });
+    gtag('consent', 'update', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied'
+    });
     clearAnalyticsCookies();
+    try { window.localStorage.removeItem('_gcl_ls'); } catch (e) { /* nothing to remove */ }
   }
 
   function showBanner(moveFocus) {
