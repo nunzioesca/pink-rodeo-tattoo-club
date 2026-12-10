@@ -11,7 +11,7 @@ Federica Aiello is a fine line tattoo artist in North London. The page exists to
 | Item | Status |
 |---|---|
 | Logo | Done, in the hero |
-| Photos of her work | Done, 16 in the gallery (butterflies and pumpkin with bow added 11 October; floral scissors, rose script, KB initials and wrist script added 10 December) |
+| Photos of her work | Done, 17 in the gallery (butterflies and pumpkin with bow added 11 October; floral scissors, KB initials, swallows, shadow script and tiny heart added 10 December) |
 | About text and portrait | Done |
 | GA4 ID `G-WEJ9S352CD` | Done, in `script.js` |
 | Link-preview image | Done, `assets/social-preview.jpg` |
@@ -42,7 +42,7 @@ Heading order: h1, then h2 "Hi, I'm Federica Aiello", "My recent work", "Your qu
 
 ### Gallery page (`/gallery/`, added 14 November 2026)
 
-Title `Fine Line Tattoo Gallery | Pink Rodeo Tattoo Club`; h1 "Fine line tattoo gallery"; all 16 photos in the framed grid, newest first, opening in the viewer; then the "Ready for your tattoo?" band with the standard call to action (`data-location="gallery"`). Head holds ImageGallery (16 ImageObjects, creator Federica) and BreadcrumbList data.
+Title `Fine Line Tattoo Gallery | Pink Rodeo Tattoo Club`; h1 "Fine line tattoo gallery"; all 17 photos in the framed grid, newest first, opening in the viewer; then the "Ready for your tattoo?" band with the standard call to action (`data-location="gallery"`). Head holds ImageGallery (17 ImageObjects, creator Federica) and BreadcrumbList data.
 
 ### FAQ page (`/faq/`, added 24 October 2026)
 
@@ -67,7 +67,7 @@ Title `Fine Line Tattoo FAQ, Cost and Aftercare | Pink Rodeo Tattoo Club`; h1 "F
 
 "Since 2019" was added at the user's request, overriding the original no-years rule.
 
-**My recent work** (h2): 16 photos in frames, newest first. New photos always go on top of the gallery and at the start of the home page row, so returning clients see them straight away. Current order (floral scissors, rose script, KB initials, wrist script, cowboy boot, stars, pumpkin with bow, Luna, boots stamp, butterflies, clock tower, lemon stamp, two stars, four, numbers, forearm script). Clicking a photo opens a larger copy in a viewer (previous and next buttons, arrow keys, Escape or the close button to leave).
+**My recent work** (h2): 17 photos in frames, newest first. New photos always go on top of the gallery and at the start of the home page row, so returning clients see them straight away. Current order (swallows, shadow script, tiny heart, floral scissors, KB initials, cowboy boot, stars, pumpkin with bow, Luna, boots stamp, butterflies, clock tower, lemon stamp, two stars, four, numbers, forearm script). Clicking a photo opens a larger copy in a viewer (previous and next buttons, arrow keys, Escape or the close button to leave).
 
 **Ready for your tattoo?** (h2, the closing section)
 > I work by appointment in North London, from Tuesday to Saturday. To enquire, send me a DM on Instagram with:
@@ -162,7 +162,7 @@ robots.txt
 sitemap.xml
 assets/
   logo/             Federica's logo, cropped square and resized (480px)
-  work/             16 photos, each in 640px, 960px and 1400px widths, as JPEG and WebP (the 1400px WebP opens in the viewer)
+  work/             17 photos, each in 640px, 960px and 1400px widths, as JPEG and WebP (the 1400px WebP opens in the viewer)
   about/            Federica's portrait, 480x600, JPEG and WebP
   favicon-48/96/192.png, apple-touch-icon.png   the logo as a round icon (what Google shows beside the result)
 favicon.ico         the same icon, at the site root where browsers and Google look first
