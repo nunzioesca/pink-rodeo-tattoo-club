@@ -11,7 +11,7 @@ Federica Aiello is a fine line tattoo artist in North London. The page exists to
 | Item | Status |
 |---|---|
 | Logo | Done, in the hero |
-| 12 photos of her work | Done, in the gallery (butterflies and pumpkin with bow added 11 October) |
+| Photos of her work | Done, 16 in the gallery (butterflies and pumpkin with bow added 11 October; floral scissors, rose script, KB initials and wrist script added 10 December) |
 | About text and portrait | Done |
 | GA4 ID `G-WEJ9S352CD` | Done, in `script.js` |
 | Link-preview image | Done, `assets/social-preview.jpg` |
@@ -29,7 +29,7 @@ The redesign takes its layout ideas from primitivearttattoo.it and geniusathleti
 4. **Hero** `<header>`: pink kicker "Pink Rodeo Tattoo Club · North London", the `<h1>`, one lead line, and the cowboy-boot photo in the star frame on the right (stacked on phones). No buttons here.
 5. **Fact strip**: white band with Tattooing since 2019, North London, Tuesday to Saturday, By appointment (pink stars between them; two pairs on phones).
 6. **About** `<section>`: light pink box with Federica's photo as a small oval in a pink ring with two little pink stars (chosen by Federica, 15 November 2026), and the label "About me"; side by side from 900px (photo left, text left-aligned), photo above the text on phones and kept small there (7.5rem wide; 9rem on tablets; 13rem beside the words). Under the box: Message me on Instagram and Follow me on Instagram buttons (`data-location="about"`).
-7. **My recent work** on a white band (label "Portfolio"): one row of 8 photos that scrolls sideways (1.2 visible on phones, 2 from 600px, 3 from 900px, 4 from 1400px), arrow buttons, a "See the full gallery" end card and button. Photos open in the viewer.
+7. **My recent work** on a white band (label "Portfolio"): one row of the 8 newest photos that scrolls sideways (1.2 visible on phones, 2 from 600px, 3 from 900px, 4 from 1400px), arrow buttons, a "See the full gallery" end card and button. Photos open in the viewer.
 8. **Your questions** (label "Good to know"): 4 questions copied word for word from the FAQ page, as tap-to-open panels, then "See all questions" to `/faq/`.
 9. **Ready for your tattoo?** on a white band (label "Booking", `id="book"`): what to send, then the standard call to action.
 10. **Footer**: copyright line with "Cookie choices", then the Copyright and Privacy notes. No columns.
@@ -42,7 +42,7 @@ Heading order: h1, then h2 "Hi, I'm Federica Aiello", "My recent work", "Your qu
 
 ### Gallery page (`/gallery/`, added 14 November 2026)
 
-Title `Fine Line Tattoo Gallery | Pink Rodeo Tattoo Club`; h1 "Fine line tattoo gallery"; all 12 photos in the framed grid, opening in the viewer; then the "Ready for your tattoo?" band with the standard call to action (`data-location="gallery"`). Head holds ImageGallery (12 ImageObjects, creator Federica) and BreadcrumbList data.
+Title `Fine Line Tattoo Gallery | Pink Rodeo Tattoo Club`; h1 "Fine line tattoo gallery"; all 16 photos in the framed grid, newest first, opening in the viewer; then the "Ready for your tattoo?" band with the standard call to action (`data-location="gallery"`). Head holds ImageGallery (16 ImageObjects, creator Federica) and BreadcrumbList data.
 
 ### FAQ page (`/faq/`, added 24 October 2026)
 
@@ -67,7 +67,7 @@ Title `Fine Line Tattoo FAQ, Cost and Aftercare | Pink Rodeo Tattoo Club`; h1 "F
 
 "Since 2019" was added at the user's request, overriding the original no-years rule.
 
-**My recent work** (h2): 12 photos in frames, in a fixed order (cowboy boot, stars, pumpkin with bow, Luna, boots stamp, butterflies, clock tower, lemon stamp, two stars, four, numbers, forearm script). Clicking a photo opens a larger copy in a viewer (previous and next buttons, arrow keys, Escape or the close button to leave).
+**My recent work** (h2): 16 photos in frames, newest first. New photos always go on top of the gallery and at the start of the home page row, so returning clients see them straight away. Current order (floral scissors, rose script, KB initials, wrist script, cowboy boot, stars, pumpkin with bow, Luna, boots stamp, butterflies, clock tower, lemon stamp, two stars, four, numbers, forearm script). Clicking a photo opens a larger copy in a viewer (previous and next buttons, arrow keys, Escape or the close button to leave).
 
 **Ready for your tattoo?** (h2, the closing section)
 > I work by appointment in North London, from Tuesday to Saturday. To enquire, send me a DM on Instagram with:
@@ -162,7 +162,7 @@ robots.txt
 sitemap.xml
 assets/
   logo/             Federica's logo, cropped square and resized (480px)
-  work/             12 photos, each in 640px, 960px and 1400px widths, as JPEG and WebP (the 1400px WebP opens in the viewer)
+  work/             16 photos, each in 640px, 960px and 1400px widths, as JPEG and WebP (the 1400px WebP opens in the viewer)
   about/            Federica's portrait, 480x600, JPEG and WebP
   favicon-48/96/192.png, apple-touch-icon.png   the logo as a round icon (what Google shows beside the result)
 favicon.ico         the same icon, at the site root where browsers and Google look first
