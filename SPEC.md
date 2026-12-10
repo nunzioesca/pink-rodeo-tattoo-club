@@ -52,14 +52,16 @@ Title `Fine Line Tattoo FAQ, Cost and Aftercare | Pink Rodeo Tattoo Club`; h1 "F
 
 **Title tag** (61 characters, 545 px wide in Google's title font, so it is not cut off): `Fine Line Tattoo Artist North London | Pink Rodeo Tattoo Club`
 
-**Meta description** (148 characters): `I'm Federica Aiello, a fine line tattoo artist in North London. Delicate tattoos at Pink Rodeo Tattoo Club, by appointment. Message me on Instagram.`
+**Meta description** (150 characters): `I'm Federica Aiello, a fine line tattoo artist in North London. Pink Rodeo Tattoo Club is my little community for small tattoos with personal stories.`
+
+**Positioning (10 Dec 2026):** Pink Rodeo Tattoo Club is presented as Federica’s tattoo community, not a studio. It appears woven into the home About text (with @federicaiellotattoo), in a first FAQ question "What is Pink Rodeo Tattoo Club?" that must not repeat the About text, in the meta description and in the Organization JSON-LD with `founder`. No event wording.
 
 **Hero**
 - Logo: Federica's logo image
 - h1: Fine line tattoo artist in North London
 
 **About** (h2: Hi, I'm Federica Aiello), in a light pink box with her tall oval portrait on its top edge
-> I'm a female tattoo artist, and I've been tattooing since 2019. I specialise in fine line: delicate details and clean lines, in tattoos that feel personal to the person wearing them.
+> I'm a female tattoo artist, and I've been tattooing since 2019. I specialise in delicate fine line tattoos that look as if they’ve always been there.
 >
 > From a tiny tattoo that holds a memory to a design we create from scratch, every one is made with patience and a light touch.
 >
